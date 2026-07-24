@@ -1,0 +1,7 @@
+mkdir Question5
+cd Question5
+mkdir Screenshots
+
+nano answer.txt
+
+cat answer.txt

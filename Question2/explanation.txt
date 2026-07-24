@@ -1,0 +1,14 @@
+1. nano process_manager.c
+Created a C program that simulates a web server creating and managing child processes.
+
+2. sudo apt update
+Updated the Ubuntu package list before installing the GCC compiler.
+
+3. sudo apt install gcc -y
+Installed the GCC compiler required to compile C programs.
+
+4. gcc process_manager.c -o process_manager
+Compiled the C source code into an executable file named process_manager.
+
+5. ./process_manager
+Executed the program to create child processes, monitor them, terminate an unresponsive child process using a signal, and prevent zombie processes using waitpid().

@@ -1,0 +1,25 @@
+Justification of the Solution
+
+tail -f
+Continuously monitors the log file and displays newly added entries in real time.
+
+grep
+Filters the log output and extracts only the ERROR messages.
+
+Pipe (|)
+Transfers the output of tail directly to grep without creating intermediate files, making processing efficient.
+
+tee
+Displays the filtered output on the screen while simultaneously storing it in error_report.txt.
+
+Redirection (>)
+Stores the extracted ERROR messages in a separate report file.
+
+Redirection (>>)
+Appends new log entries to the existing log file without overwriting previous data.
+
+2> /dev/null
+Redirects error messages to /dev/null, preventing unnecessary output from appearing on the terminal.
+
+How They Work Together
+The monitoring pipeline continuously watches the log file, filters ERROR messages, saves them into a report file, and suppresses unnecessary errors. This provides efficient real-time log analysis with minimal resource usage.

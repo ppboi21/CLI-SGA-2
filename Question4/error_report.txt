@@ -1,0 +1,6 @@
+ERROR: Database Connection Failed
+ERROR: Disk Space Low
+ERROR: Memory Overflow
+ERROR: Network Failure
+ERROR: Memory Overflow
+ERROR: Network Failure

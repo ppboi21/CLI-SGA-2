@@ -1,0 +1,11 @@
+1. nano employee_records.c
+Created a C program that uses Linux system calls to manage employee records.
+
+2. gcc employee_records.c -o employee_records
+Compiled the C program into an executable named employee_records.
+
+3. ./employee_records
+Executed the program to create a file, write employee records, update a specific record, and retrieve all records.
+
+4. ls
+Verified that the executable and employees.dat file were created successfully.

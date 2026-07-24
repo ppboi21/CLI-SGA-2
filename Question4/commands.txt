@@ -1,0 +1,13 @@
+nano server.log
+
+cat server.log
+
+tail -f server.log | grep --line-buffered "ERROR" | tee error_report.txt
+
+echo "INFO: New User Connected" >> server.log
+echo "ERROR: Memory Overflow" >> server.log
+echo "ERROR: Network Failure" >> server.log
+
+cat error_report.txt
+
+ls sample.txt 2> /dev/null

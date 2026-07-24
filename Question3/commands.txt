@@ -1,0 +1,7 @@
+nano employee_records.c
+
+gcc employee_records.c -o employee_records
+
+./employee_records
+
+ls

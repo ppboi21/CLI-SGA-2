@@ -1,0 +1,19 @@
+Justification of the Solution
+
+open()
+The open() system call creates or opens the employees.dat file with read and write permissions.
+
+write()
+The write() system call stores employee records in the file and updates a specific employee record.
+
+read()
+The read() system call retrieves employee records from the file for display.
+
+lseek()
+The lseek() system call moves the file pointer to a specific location, allowing only the required employee record to be updated without rewriting the entire file.
+
+close()
+The close() system call closes the file after all operations are completed, ensuring that data is properly saved and system resources are released.
+
+How They Work Together
+The program first creates the file using open(), stores employee records using write(), updates a selected record using lseek() and write(), retrieves records using lseek() and read(), and finally closes the file using close(). This approach efficiently manages file data while minimizing unnecessary disk operations.

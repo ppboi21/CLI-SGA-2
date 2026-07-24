@@ -1,0 +1,8 @@
+nano process_manager.c
+
+sudo apt update
+sudo apt install gcc -y
+
+gcc process_manager.c -o process_manager
+
+./process_manager

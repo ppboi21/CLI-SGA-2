@@ -1,0 +1,11 @@
+1. mkdir Question5
+Created a separate directory for Question 5.
+
+2. mkdir Screenshots
+Created a folder to store screenshots.
+
+3. nano answer.txt
+Prepared a document explaining the different recovery mechanisms available in vi and proposed the most reliable recovery strategy.
+
+4. cat answer.txt
+Displayed the contents of the answer document for verification.

@@ -1,0 +1,44 @@
+1. mkdir submissions
+Created a folder named submissions to store sample student assignment files.
+
+2. mkdir backup
+Created a backup folder where unique submissions are copied.
+
+3. ls
+Listed the current directory to verify the required folders were created successfully.
+
+4. echo "Assignment by Alice" > submissions/alice.txt
+Created the first sample submission file for testing.
+
+5. echo "Assignment by Bob" > submissions/bob.txt
+Created another sample student submission.
+
+6. cp submissions/alice.txt submissions/alice_duplicate.txt
+Created a duplicate submission to test duplicate detection.
+
+7. echo "Assignment by Charlie" > submissions/charlie.txt
+Created another unique submission file.
+
+8. ls submissions
+Verified all submission files were created successfully.
+
+9. nano backup_script.sh
+Created and edited the shell script for processing submissions.
+
+10. chmod +x backup_script.sh
+Made the shell script executable.
+
+11. ./backup_script.sh
+Executed the shell script to identify duplicates, back up unique files, generate a report, and log errors.
+
+12. ls backup
+Verified that only unique files were copied to the backup folder.
+
+13. cat report.txt
+Displayed the report showing the number of processed, duplicate, and backed-up files.
+
+14. cat errors.log
+Checked the error log to verify whether any errors occurred during execution.
+
+15. ls
+Verified all required files and folders for Question 1 were successfully created.

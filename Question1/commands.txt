@@ -1,0 +1,18 @@
+mkdir submissions
+mkdir backup
+ls
+
+echo "Assignment by Alice" > submissions/alice.txt
+echo "Assignment by Bob" > submissions/bob.txt
+cp submissions/alice.txt submissions/alice_duplicate.txt
+echo "Assignment by Charlie" > submissions/charlie.txt
+ls submissions
+
+nano backup_script.sh
+chmod +x backup_script.sh
+./backup_script.sh
+
+ls backup
+cat report.txt
+cat errors.log
+ls

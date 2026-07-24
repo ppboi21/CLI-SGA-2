@@ -1,0 +1,16 @@
+Justification of the Solution
+
+Process Creation:
+The fork() system call is used to create child processes. Each child process executes independently, allowing multiple tasks to run concurrently.
+
+Process Monitoring:
+The parent process monitors the child processes by waiting for a specific period and checking their execution status.
+
+Preventing Zombie Processes:
+The waitpid() function waits for each child process to terminate and collects its exit status. This prevents zombie processes from remaining in the system.
+
+Signal Handling:
+The kill() function sends the SIGKILL signal to terminate an unresponsive child process. This helps the parent process regain control and prevents resource wastage.
+
+How They Work Together:
+The parent process creates child processes using fork(), monitors them during execution, terminates any unresponsive child using kill(), and finally uses waitpid() to clean up terminated child processes. Together, these mechanisms ensure efficient process management and prevent zombie processes.

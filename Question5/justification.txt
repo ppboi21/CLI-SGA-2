@@ -1,0 +1,13 @@
+Justification of the Solution
+
+Swap files are the primary recovery mechanism in vi because they continuously save editing progress while a file is being modified.
+
+Auto-recovery detects the swap file after an unexpected shutdown and allows the user to restore unsaved changes.
+
+Undo history is useful only during the active editing session and is usually unavailable after a crash.
+
+Registers temporarily store copied or deleted text but are not intended for crash recovery.
+
+Backup files preserve only the previously saved version of the file and cannot recover recent unsaved edits.
+
+Therefore, using swap files together with vi's auto-recovery feature is the most reliable recovery strategy because it provides the highest probability of restoring unsaved work after a system crash.

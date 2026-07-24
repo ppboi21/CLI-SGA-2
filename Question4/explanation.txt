@@ -1,0 +1,17 @@
+1. nano server.log
+Created a sample log file containing INFO and ERROR messages.
+
+2. cat server.log
+Displayed the contents of the log file to verify that it was created correctly.
+
+3. tail -f server.log | grep --line-buffered "ERROR" | tee error_report.txt
+Monitored the log file in real time, filtered only ERROR messages, and stored them in error_report.txt.
+
+4. echo "..." >> server.log
+Appended new log entries to simulate a running server.
+
+5. cat error_report.txt
+Displayed the extracted ERROR messages stored in the report file.
+
+6. ls sample.txt 2> /dev/null
+Demonstrated how /dev/null suppresses unnecessary error messages by redirecting standard error.
